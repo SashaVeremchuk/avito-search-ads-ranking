@@ -89,6 +89,8 @@ avito-search-ads-ranking/
 ├── pack_submission.py      # Утилита упаковки прогнозов в топ-10
 ├── requirements.txt
 └── README.md
+```
+---
 
 ## 6. Инструкция по запуску
 
