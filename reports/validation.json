@@ -1,0 +1,13 @@
+{
+  "val_day": 4,
+  "baseline_pctr": 0.263564,
+  "lgbm_ndcg10": 0.286072,
+  "xgb_ndcg_ndcg10": 0.287841,
+  "xgb_pair_ndcg10": 0.284357,
+  "ensemble_ndcg10": 0.292063,
+  "ensemble_weights": {
+    "lgb": 0.6,
+    "xgb_ndcg": 0.2,
+    "xgb_pair": 0.2
+  }
+}
