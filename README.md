@@ -96,7 +96,7 @@ avito-search-ads-ranking/
 
 1. **Клонируйте репозиторий и установите зависимости:**
 ```bash
-git clone https://github.com<ваш-логин>/avito-search-ads-ranking.git
+git clone https://github.com/SashaVeremchuk/avito-search-ads-ranking.git
 cd avito-search-ads-ranking
 pip install -r requirements.txt
 ```
